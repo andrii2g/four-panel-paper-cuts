@@ -2,6 +2,8 @@
 
 Divide one 8×8 board into four rectangles. Every piece must contain exactly one red circle and one blue diamond.
 
+![Puzzle in progress with two cuts left and a dashed line previewing a cut in the selected rectangle](docs/screenshots/playing.png)
+
 ## Play
 
 Run with Python and Tkinter installed.
@@ -28,6 +30,8 @@ The tests check the rules and all 6,496 legal three-cut sequences. Exactly two s
 <summary>Reference solution</summary>
 
 Cut between columns D and E. Cut the left piece between rows 3 and 4 and the right piece between rows 5 and 6, in either order.
+
+![Solved board with one red circle and one blue diamond in each of the four rectangles](docs/screenshots/solved.png)
 
 </details>
 
